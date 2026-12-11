@@ -1,0 +1,49 @@
+FASTA Sequence Report: human_globin_mrna.fasta
+========================================================================
+Sequences found: 4
+
+[1] NM_000518.5 - Homo sapiens hemoglobin subunit beta (HBB), mRNA
+  Length     : 628 bp
+  GC content : 51.27% (322 G+C)
+  Composition:
+    A:      139 ( 22.13%)
+    C:      157 ( 25.00%)
+    G:      165 ( 26.27%)
+    T:      167 ( 26.59%)
+
+[2] NM_000558.5 - Homo sapiens hemoglobin subunit alpha 1 (HBA1), mRNA
+  Length     : 577 bp
+  GC content : 64.47% (372 G+C)
+  Composition:
+    A:       99 ( 17.16%)
+    C:      216 ( 37.44%)
+    G:      156 ( 27.04%)
+    T:      106 ( 18.37%)
+
+[3] NM_000519.4 - Homo sapiens hemoglobin subunit delta (HBD), mRNA
+  Length     : 620 bp
+  GC content : 50.65% (314 G+C)
+  Composition:
+    A:      142 ( 22.90%)
+    C:      149 ( 24.03%)
+    G:      165 ( 26.61%)
+    T:      164 ( 26.45%)
+
+[4] NM_000559.3 - Homo sapiens hemoglobin subunit gamma 1 (HBG1), mRNA
+  Length     : 587 bp
+  GC content : 51.28% (301 G+C)
+  Composition:
+    A:      150 ( 25.55%)
+    C:      149 ( 25.38%)
+    G:      152 ( 25.89%)
+    T:      136 ( 23.17%)
+
+------------------------------------------------------------------------
+Summary (4 sequence(s))
+  Total length : 2,412 bp
+  Overall GC   : 54.27% (1,309 G+C)
+  Composition  :
+    A:      530 ( 21.97%)
+    C:      671 ( 27.82%)
+    G:      638 ( 26.45%)
+    T:      573 ( 23.76%)
